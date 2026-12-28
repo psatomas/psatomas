@@ -100,6 +100,7 @@ ExeKPro is evolving toward B2B execution infrastructure for DeFi applications, w
 [Website](https://exekpro.com) · [Repository](https://github.com/psatomas/ExeKPro)
 
 </details>
+
 ---
 
 <details>
